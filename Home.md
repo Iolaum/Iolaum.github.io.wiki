@@ -1,4 +1,4 @@
-# Setup instructions
+# Setup Instructions
 
 Sample instructions on workflow:
 
